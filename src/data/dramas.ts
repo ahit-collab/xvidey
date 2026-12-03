@@ -1,8 +1,8 @@
 import { Drama } from '../types';
 
 export const AD_CONFIG = {
-  POPUNDER_LINK: `<script src="https://landslidegraphsystems.com/ad/a0/fb/ada0fbb46cee3478888384a89b3526e4.js"></script>`,
-  DIRECT_LINK: `https://landslidegraphsystems.com/h028dczkx?key=9fc7ff10c56484551924fe3a90bf5062`,
+  POPUNDER_LINK: `<script data-cfasync="false" src="https://sufae.com/1/ada0fbb46cee3478888384a89b3526e4"></script>`,
+  DIRECT_LINK: `https://apiguinee.org/4/9fc7ff10c56484551924fe3a90bf5062`,
   BANNER_KOTAK: `<script>
   atOptions = {
     'key' : '2dc81724611cd54ca49d7a91d844fb69',
@@ -12,7 +12,7 @@ export const AD_CONFIG = {
     'params' : {}
   };
 </script>
-<script src="https://landslidegraphsystems.com/2dc81724611cd54ca49d7a91d844fb69/invoke.js"></script>
+<script data-cfasync="false" src="https://carwheelcn.com/22/2dc81724611cd54ca49d7a91d844fb69"></script>
 <script>
   atOptions = {
     'key' : '8a3654096ea6956d96983d9b1d81301f',
@@ -22,7 +22,7 @@ export const AD_CONFIG = {
     'params' : {}
   };
 </script>
-<script src="https://landslidegraphsystems.com/8a3654096ea6956d96983d9b1d81301f/invoke.js"></script>`,
+<script data-cfasync="false" src="https://carwheelcn.com/22/8a3654096ea6956d96983d9b1d81301f"></script>`,
   BANNER_HORIZONTAL: `<script>
   atOptions = {
     'key' : 'e846c889a66aed61a429bb27642a4e1c',
@@ -32,7 +32,7 @@ export const AD_CONFIG = {
     'params' : {}
   };
 </script>
-<script src="https://landslidegraphsystems.com/e846c889a66aed61a429bb27642a4e1c/invoke.js"></script>`,
+<script data-cfasync="false" src="https://carwheelcn.com/22/e846c889a66aed61a429bb27642a4e1c"></script>`,
 };
 
 export const DRAMAS_DATA: Drama[] = [

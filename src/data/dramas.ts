@@ -46,10 +46,10 @@ export const DRAMAS_DATA: Drama[] = [
       "Asian",
       "Drama"
     ],
-    "posterUrl": "https://cdn.aceimg.com/Pr0dPXIug.jpg",
-    "bannerUrl": "https://cdn.aceimg.com/Pr0dPXIug.jpg",
-    "synopsis": "Streaming online: [Uncensored]葉山さゆり JUR-325 The Whole Story Of How A Tall Wife From The Mom’s Volleyball Team. Duration 157:08, 1,361,980 views. Synchronized thumbnail and direct embed player.",
-    "rating": 4.3,
+    "posterUrl": "https://pixibay.cc/icdz9ge8td0l_t.jpg",
+    "bannerUrl": "https://pixibay.cc/icdz9ge8td0l_t.jpg",
+    "synopsis": "Skandal SPG Handphone Dipake Sama Gadun. Duration 157:08, 1,361,980 views. Synchronized thumbnail and direct embed player.",
+    "rating": 9,
     "views": 1361980,
     "viewCountFormatted": "1,361,980",
     "isNewRelease": false,
@@ -57,20 +57,20 @@ export const DRAMAS_DATA: Drama[] = [
     "isTrending": true,
     "type": "Film Layar Lebar",
     "duration": "157:08",
-    "director": "Eporner Asian Cinema",
+    "director": "myself",
     "cast": [
       "Asian Actress",
       "Featured Star"
     ],
-    "videoUrl": "https://www.indoav.com/video/embed/k9ckjCVOpmMZ/EM",
-    "embedUrl": "https://www.indoav.com/video/embed/k9ckjCVOpmMZ/EM",
-    "embedCode": "<iframe width=\"100%\" height=\"100%\" src=\"https://www.indoav.com/video/embed/k9ckjCVOpmMZ/EM\" frameborder=\"0\" allowfullscreen></iframe>"
+    "videoUrl": "https://morencius.com/embed/icdz9ge8td0l",
+    "embedUrl": "https://morencius.com/embed/icdz9ge8td0l",
+    "embedCode": "<iframe width=\"100%\" height=\"100%\" src=\"https://morencius.com/embed/icdz9ge8td0l" frameborder=\"0\" allowfullscreen></iframe>"
   },
   {
     "id": "d230",
-    "title": "Beautiful Wife With Gorgeous Boobs Gets Her Breasts Massage And Oil Whole Body",
+    "title": "Skandal SPG Handphone Dipake Sama Gadun",
     "episodeCount": 1,
-    "year": 2025,
+    "year": 2026,
     "genres": [
       "Erotics",
       "Asian",

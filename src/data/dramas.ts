@@ -64,7 +64,7 @@ export const DRAMAS_DATA: Drama[] = [
     ],
     "videoUrl": "https://morencius.com/embed/icdz9ge8td0l",
     "embedUrl": "https://morencius.com/embed/icdz9ge8td0l",
-    "embedCode": "<iframe width=\"100%\" height=\"100%\" src=\"https://morencius.com/embed/icdz9ge8td0l" frameborder=\"0\" allowfullscreen></iframe>"
+    "embedCode": "<iframe width=\"100%\" height=\"100%\" src=\"https://morencius.com/embed/icdz9ge8td0l/\" frameborder=\"0\" allowfullscreen></iframe>"
   },
   {
     "id": "d230",

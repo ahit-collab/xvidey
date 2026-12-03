@@ -3,8 +3,16 @@ import { Drama } from '../types';
 export const AD_CONFIG = {
   POPUNDER_LINK: `<script data-cfasync="false" src="https://sufae.com/1/ada0fbb46cee3478888384a89b3526e4"></script>`,
   DIRECT_LINK: `https://apiguinee.org/4/9fc7ff10c56484551924fe3a90bf5062`,
-  BANNER_KOTAK: `<script async fetchpriority="high" data-cfasync="false" src="https://carwheelcn.com/21/ec37bb88a662ba048e57f013fc3565b3"></script>
-<div id="container-ec37bb88a662ba048e57f013fc3565b3"></div>`,
+  BANNER_KOTAK: `<script>
+  atOptions = {
+    'key' : 'e846c889a66aed61a429bb27642a4e1c',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://carwheelcn.com/22/e846c889a66aed61a429bb27642a4e1c"></script>`,
   BANNER_HORIZONTAL: ``,
 };
 

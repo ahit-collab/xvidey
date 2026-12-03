@@ -1,6 +1,6 @@
 {
-  "name": "X-VIDEY - Premium Drama & Movie Streaming",
-  "description": "Watch full HD drama and movie streaming online with English subtitles. Discover trending series, new releases, and interactive video players.",
+  "name": "X-VIDEY - Premium Video Streaming",
+  "description": "Watch full HD and interactive video players.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

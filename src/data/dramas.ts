@@ -5,6 +5,16 @@ export const AD_CONFIG = {
   DIRECT_LINK: `https://apiguinee.org/4/9fc7ff10c56484551924fe3a90bf5062`,
   BANNER_KOTAK: `<script>
   atOptions = {
+    'key' : '2dc81724611cd54ca49d7a91d844fb69',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://carwheelcn.com/22/2dc81724611cd54ca49d7a91d844fb69"></script>`,
+  BANNER_HORIZONTAL: `<script>
+  atOptions = {
     'key' : 'e846c889a66aed61a429bb27642a4e1c',
     'format' : 'iframe',
     'height' : 90,
@@ -13,7 +23,6 @@ export const AD_CONFIG = {
   };
 </script>
 <script data-cfasync="false" src="https://carwheelcn.com/22/e846c889a66aed61a429bb27642a4e1c"></script>`,
-  BANNER_HORIZONTAL: ``,
 };
 
 export const DRAMAS_DATA: Drama[] = [

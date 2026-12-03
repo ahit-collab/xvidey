@@ -62,9 +62,9 @@ export const DRAMAS_DATA: Drama[] = [
       "Asian Actress",
       "Featured Star"
     ],
-    "videoUrl": "https://www.eporner.com/embed/Z8G78SoBlGg/",
-    "embedUrl": "https://www.eporner.com/embed/Z8G78SoBlGg/",
-    "embedCode": "<iframe width=\"100%\" height=\"100%\" src=\"https://www.eporner.com/embed/Z8G78SoBlGg/\" frameborder=\"0\" allowfullscreen></iframe>"
+    "videoUrl": "https://www.indoav.com/video/embed/k9ckjCVOpmMZ/EM",
+    "embedUrl": "https://www.indoav.com/video/embed/k9ckjCVOpmMZ/EM",
+    "embedCode": "<iframe width=\"100%\" height=\"100%\" src=\"https://www.indoav.com/video/embed/k9ckjCVOpmMZ/EM\" frameborder=\"0\" allowfullscreen></iframe>"
   },
   {
     "id": "d230",

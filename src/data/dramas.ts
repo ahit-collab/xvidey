@@ -38,7 +38,7 @@ export const AD_CONFIG = {
 export const DRAMAS_DATA: Drama[] = [
   {
     "id": "d229",
-    "title": "[Uncensored]葉山さゆり JUR-325 The Whole Story Of How A Tall Wife From The Mom’s Volleyball Team",
+    "title": "Bokep Indo – Skandal SPG Handphone Dipake Sama Gadun",
     "episodeCount": 1,
     "year": 2025,
     "genres": [
